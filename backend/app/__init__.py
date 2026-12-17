@@ -1,0 +1,1 @@
+"""ProofPath AI backend application."""
